@@ -1,0 +1,6 @@
+# 这几个文件决定哪些网站可以使用 aastar.io 的 Passkey。
+# 往名单里加一个域名，就等于允许那个网站调起用户所有的 aastar.io Passkey，
+# 所以改动必须由下面的人批准。合并到 main 会自动上线。
+/public/.well-known/   @jhfnetboy @clestons
+/public/_headers       @jhfnetboy @clestons
+/.github/CODEOWNERS    @jhfnetboy @clestons
